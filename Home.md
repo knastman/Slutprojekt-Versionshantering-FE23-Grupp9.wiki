@@ -3,7 +3,7 @@ Welcome to the Slutprojekt-Versionshantering-FE23-Grupp9 - Gritsquare wiki!
 ## Uppgiften
 Bygg en webbapp/site där användaren kan posta public meddelanden på en sida. Använd Firebase databas för hantering av meddelanden/användarinfo. 
 
-#### Krav på siten
+### Krav
 * Skapa ett "public messageboard" med features.
 * Alla som besöker sidan kan skriva ett meddelande & visa den där på sidan. 
 * Skiss ska finnas
