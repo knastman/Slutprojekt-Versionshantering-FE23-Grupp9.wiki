@@ -7,7 +7,8 @@
 [Red Hat Display](https://fonts.google.com/specimen/Red+Hat+Display) - Brödtext 
 
 ### Färger
-#6be8c3 Skarp ljusgrön
-#0076a5 Ljusblå
-Är basfärgerna som allt utgår från.
+#6be8c3 Skarp ljusgrön <br>
+#0076a5 Ljusblå<br>
+Är basfärgerna som allt utgår från.<br>
+
 Bakgrunden är mörk by default #33353d  
