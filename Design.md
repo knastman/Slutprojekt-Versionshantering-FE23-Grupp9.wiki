@@ -22,4 +22,8 @@ Footer - Gillaknapp + Deleteknapp
 ### Alternativt utseende 
 * För tex message of the day
 
+### Logo & favicon
+En enkel logo gjordes för sidan som används även till favicon. 
+
+
 
