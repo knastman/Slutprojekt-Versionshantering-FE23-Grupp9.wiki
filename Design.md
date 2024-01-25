@@ -13,3 +13,13 @@
 Är basfärgerna som allt utgår från.<br>
 
 Bakgrunden är mörk by default #33353d  
+
+### Layout för meddelanden
+Header - Användarnamn + Tid/Datum
+Body - Meddelandetext
+Footer - Gillaknapp + Deleteknapp
+
+### Alternativt utseende 
+* För tex message of the day
+
+
