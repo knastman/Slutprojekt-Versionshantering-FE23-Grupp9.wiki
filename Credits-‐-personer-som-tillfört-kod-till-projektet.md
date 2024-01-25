@@ -3,4 +3,4 @@ Personer som tillfört kod till projektet
 * Melker Dahl (message of the day)
 * Elvira Ericsson (scroll to top)
 
-_* Amanda Andersson (popup som bekräftar raderat meddelande)_
+_* Ej klar - Amanda Andersson (popup som bekräftar raderat meddelande)_
