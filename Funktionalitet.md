@@ -10,6 +10,7 @@
 * Ändra innehållet i ett postat inlägg genom att klicka på texten.
 * Möjlighet att direkt återvända till början av sidan efter att man scrollat ner.
 * Ett randomiserat inlägg highlightas.
+* Meddelanden äldre än 3 dagar visas inte.
 
 # Firebase
 
