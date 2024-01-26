@@ -3,4 +3,4 @@ Personer som tillfört kod till projektet
 * Melker Dahl (message of the day)
 * Elvira Ericsson (scroll to top)
 * Tim Fielding (användarnamnet sparas i cookies)
-* _Alrik He (redigera redan skickade meddelanden) - ej aktiv för meddelanden visas ej korrekt_
+* _Alrik He (redigera redan skickade meddelanden)
