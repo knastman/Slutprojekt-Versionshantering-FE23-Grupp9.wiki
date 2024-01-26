@@ -1,6 +1,6 @@
 # Javascript
 
-## Funktioner på sidan som använder script:
+### Funktioner på sidan som använder script:
 
 * Posta inlägg som dyker upp i en feed.
 * Användarnamnet sparas via cookies och finns kvar när du besöker sidan nästa gång. Du kan ändra användarnamn när som helst. 
@@ -13,7 +13,7 @@
 
 # Firebase
 
-## Funktioner i databasen:
+### Funktioner i databasen:
 
 * Nya inlägg sparas med ett unikt id i databasen.
 * Tidpunkten för postandet registreras och placeras i kronologisk ordning.
