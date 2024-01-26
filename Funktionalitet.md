@@ -11,6 +11,7 @@
 * Möjlighet att direkt återvända till början av sidan efter att man scrollat ner.
 * Ett randomiserat inlägg highlightas.
 * Meddelanden äldre än 3 dagar visas inte.
+* Errormeddelanden om hämta/skriva till databasen går fel
 
 # Firebase
 
@@ -21,4 +22,7 @@
 * Det registreras utifrån användarnamn vem som postat inlägget.
 * Antalet gillningar inlägget mottagit registreras.
 * När ett inlägg raderas från sidan raderas det även från databasen. 
+
+# Övrigt
+* Teckenbegränsning - max 600 tecken, och minst 2 tecken för att skicka (för att undvika att någon råkar skicka tomma meddelanden)
   
