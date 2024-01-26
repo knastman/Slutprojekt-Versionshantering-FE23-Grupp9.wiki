@@ -1,6 +1,11 @@
 ## Konceptskisser
 ![image](https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/04a1b690-6efe-40c5-b9d6-645f3e07a788 ) 
 
+## Figma 
+https://www.figma.com/file/bTwvR9bky8EPpxtMCaUcvs/Gritsquare?type=design&node-id=0-1&mode=design&t=RZyRJQCuO8syIO1E-0
+![Gritsquare desktop](https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/8b4a37b1-8ef8-4a74-8ee2-339ff0f234f1)
+![Gritsquare mobile](https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/4786065e-6e07-4f2a-a169-505b7f755bdf)
+
 
 ## Grafiska riktlinjer
 ### Typsnitt
