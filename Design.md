@@ -16,11 +16,6 @@ https://www.figma.com/file/bTwvR9bky8EPpxtMCaUcvs/Gritsquare?type=design&node-id
 <img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/0256b0ac-2481-4f53-9848-180a5cfc5e37" width="220">
 
 
-
-
-
-
-
 ## Grafiska riktlinjer
 ### Typsnitt
 [Fontawesome](https://fontawesome.com/) - ikoner <br>
@@ -42,7 +37,12 @@ Footer - Gillaknapp + Deleteknapp
 * För tex message of the day
 
 ### Logo & favicon
-En enkel logo gjordes för sidan som används även till favicon. 
+En enkel logo gjordes för sidan som används även till favicon. <br>
+
+<img width="200" alt="gritsquare-logo" src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/3827cf01-fa71-4acf-9664-070851a65a7c">
+
+
+
 
 
 
