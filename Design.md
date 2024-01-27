@@ -1,6 +1,6 @@
 ## Konceptskisser
-![image](https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/04a1b690-6efe-40c5-b9d6-645f3e07a788 ) 
-<img src="image.png" width="200" height="100">
+<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/04a1b690-6efe-40c5-b9d6-645f3e07a788" width="500">
+
 
 ## Figma 
 https://www.figma.com/file/bTwvR9bky8EPpxtMCaUcvs/Gritsquare?type=design&node-id=0-1&mode=design&t=RZyRJQCuO8syIO1E-0
