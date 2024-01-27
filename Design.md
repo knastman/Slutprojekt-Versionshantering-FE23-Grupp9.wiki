@@ -9,7 +9,9 @@ https://www.figma.com/file/bTwvR9bky8EPpxtMCaUcvs/Gritsquare?type=design&node-id
 
 <img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/23b47671-93c1-4e70-8763-b4fa4f0ec88f" width="710">
 
-<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/4786065e-6e07-4f2a-a169-505b7f755bdf" width="220">
+<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/ab14bfb9-e171-40ee-aedc-d9c2a1850191" width="220">
+
+
 
 <img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/0256b0ac-2481-4f53-9848-180a5cfc5e37" width="220">
 
