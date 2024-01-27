@@ -5,7 +5,7 @@
 ## Figma 
 https://www.figma.com/file/bTwvR9bky8EPpxtMCaUcvs/Gritsquare?type=design&node-id=0-1&mode=design&t=RZyRJQCuO8syIO1E-0
 
-<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/8b4a37b1-8ef8-4a74-8ee2-339ff0f234f1" width="710">
+<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/5c4b5b59-52d6-4961-8069-6626ce779777" width="710">
 
 <img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/23b47671-93c1-4e70-8763-b4fa4f0ec88f" width="710">
 
