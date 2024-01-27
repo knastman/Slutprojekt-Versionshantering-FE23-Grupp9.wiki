@@ -1,5 +1,5 @@
-## Konceptskisser
-<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/04a1b690-6efe-40c5-b9d6-645f3e07a788" width="600">
+## Konceptskiss
+<img src="https://github.com/knastman/Slutprojekt-Versionshantering-FE23-Grupp9/assets/144622676/04a1b690-6efe-40c5-b9d6-645f3e07a788" width="500">
 
 
 ## Figma 
