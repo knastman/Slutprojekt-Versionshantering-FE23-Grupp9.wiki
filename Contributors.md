@@ -4,3 +4,4 @@ Personer som tillfört kod till projektet
 * Elvira Ericsson (scroll to top)
 * Tim Fielding (användarnamnet sparas i cookies)
 * Alrik He (redigera redan skickade meddelanden)
+* Tim Fielding (filter för svordomar)
